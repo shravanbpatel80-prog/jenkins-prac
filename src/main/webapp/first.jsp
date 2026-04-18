@@ -8,6 +8,7 @@
 </head>
 <body>
 <h2>Hello CI/CD 🚀</h2>
+<h2>CI/CD Updated by Jenkins 🔥</h2>
 <%
     out.println("Jenkins + Tomcat working!");
 %>
